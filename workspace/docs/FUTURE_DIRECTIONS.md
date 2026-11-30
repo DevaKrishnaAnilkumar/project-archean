@@ -87,3 +87,7 @@ Avida demonstrated evolution of complex digital functions in a designed environm
 10. Taylor, T. et al. (2016). [Open-Ended Evolution: Perspectives from the OEE Workshop in York](https://doi.org/10.1162/ARTL_A_00210).
 
 This is a living agenda; revisions should distinguish prior expectations from observations made after data collection.
+
+## C12-R dependencies
+
+[The learning-cost investigation](research_knowledge/C12-R.md) motivates fresh-seed confirmation of the exploratory cost response, viable frozen and null-cue controls, inherited preferences (Q-059), turnover and cap interventions (Q-060), and separation of constitutive, operating and opportunity costs. M-017 remains a prospective learning-parameter/rule evolution direction, not a completed result. No claim of scientific novelty or exact universal threshold.

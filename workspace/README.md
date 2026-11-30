@@ -26,3 +26,7 @@ The protocol for each study gives its reproduction commands. The [model history]
 ## Research checkpoints
 
 [Navigation baseline · v2.0.0](../02-v2.0.0-navigation/) · [Local-sensing pilot · v2.1.0](../03-v2.1.0-local-sensing/) · [Inherited experience · v2.2.0](../05-v2.2.0-inherited-experience/) · [Technical provenance](docs/PUBLIC_TECHNICAL_PROVENANCE.md) · [Research overview](../README.md)
+
+## Current learning-cost investigation
+
+[C12-R study guide](experiments/c12_learning_cost_recovery/) and [scientific report](docs/research_knowledge/C12-R.md) extend the C11 learning study. See the [complete experiment index](docs/EXPERIMENT_KNOWLEDGE_INDEX.md) for all later studies.

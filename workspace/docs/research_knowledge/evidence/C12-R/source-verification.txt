@@ -1,0 +1,15 @@
+b048ee9383e448d62dcc456246492f332e729883
+e03ab26bc084d27d1d945bab8351ffcab1088fb2
+workspace/experiments/c08_heritable_learning/model.cpp: OK
+workspace/experiments/c11_learning_confirmation/model.cpp: OK
+workspace/experiments/c11_learning_confirmation/PROTOCOL.md: OK
+workspace/experiments/c11_learning_confirmation/audit.py: OK
+workspace/experiments/c12_learning_cost_recovery/HISTORICAL_SEED_AUDIT.txt: OK
+workspace/experiments/c12_learning_cost_recovery/DESIGN_DRAFT.csv: OK
+workspace/experiments/c12_learning_cost_recovery/PROTOCOL_DRAFT.md: OK
+workspace/experiments/c12_learning_cost_recovery/PLANNING_REGISTER.md: OK
+workspace/experiments/c12_learning_cost_recovery/PROVISIONAL_INTEGRATION.md: OK
+workspace/experiments/c12_learning_cost_recovery/RECOVERY_DISPOSITION.md: OK
+workspace/experiments/c12_learning_cost_recovery/PROTOCOL.md: OK
+workspace/experiments/c12_learning_cost_recovery/DESIGN.csv: OK
+workspace/experiments/c12_learning_cost_recovery/PROTOCOL_LOCK.md: OK

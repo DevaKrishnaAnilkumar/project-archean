@@ -336,3 +336,23 @@ Prior M-015 row retained verbatim:
 - F-033–F-038 and H-005/H-008: evidence/limitations extended; status unchanged.
 - F-054–F-056 and M-020: initial registration. M-020 AUDITED; scientific acceptance within scope.
 - No change to M-014 or M-016–M-019. No new experiment authorised.
+
+## 18. C12-R — Reconstructed learning-cost investigation
+
+29 November 2026. Reconstruction and evaluation were separately authorised after archival recovery. Earlier C12 evidence remains unavailable; do not count it as an additional independent experiment.
+
+| ID | Record | Scientific or milestone status | Evidence and related IDs |
+|---|---|---|---|
+| F-057 | At fixed sensing, stable informative cues and zero mutation, constitutive learning overhead 1 versus 0 reduced learning-only population occupancy by 88.9392 pp and mixed learning-frequency enrichment by 58.8398 pp. | EXPLORATORY EVIDENCE | [C12-R](research_knowledge/C12-R.md) · F-034, F-035, F-038, Q-004, H-007 · Separate 97.5% adjusted intervals [-89.3870,-88.4914] and [-61.1640,-56.5155] pp; 64/64 negative. C12-R B, not a fresh replication of C12; cost region .5–.75 secondary, no exact crossover. |
+| F-058 | Higher realised resource-choice accuracy can coexist with reduced occupancy and extinction under a constitutive learning cost. | EXPLORATORY EVIDENCE | [C12-R](research_knowledge/C12-R.md) · F-027, F-028, F-034, F-057 · Frozen reference 67.5184% pooled decision accuracy, learners at cost 1/2 78.5564%/77.1870%; extinctions 56/64,63/64,64/64. Unequal exposure; relative advantage is not viability. |
+| F-059 | At overhead .125 versus zero, learning-only populations produced more births and deaths despite lower realised population occupancy. | EXPLORATORY EVIDENCE | [C12-R](research_knowledge/C12-R.md) · F-036, F-037, F-038, Q-041, Q-060 · Mean births 679.9844 vs 448.125, deaths 621.1094 vs 388.125, occupancy 87.7082% vs 95.2684%; no extinctions at either level. Secondary descriptive pattern; cap-mediated mechanism untested. |
+| Q-059 | When do evolvable inherited behavioural preferences outperform supplied lifetime learning under matched ecological and energetic conditions? | OPEN QUESTION | [C12-R](research_knowledge/C12-R.md) · H-007, H-008, Q-004, Q-054, M-017 · C12 planning P03; Kozielska & Weissing (2024) motivates inherited-preference control. Frozen-neutral reference does not answer this question. |
+| Q-060 | Does mortality-mediated release of population slots causally increase reproduction and turnover at small positive learning cost? | OPEN QUESTION | [C12-R](research_knowledge/C12-R.md) · F-036, F-037, F-059, Q-041, M-016 · Post-run C12-R observation; need cap/reward or independently manipulated turnover controls. No causal claim or approved experiment. |
+| M-021 | C12-R reconstruction, C11-B targeted confirmation and controlled learning-overhead exploration. | AUDITED | [C12-R](research_knowledge/C12-R.md) · F-054, F-055, F-056, F-057, F-058, F-059, Q-059, Q-060 · Protocol 4544457; implementation b048ee9; separately reconstructed raw evidence. Original missing C12 remains unverified; no external peer review. |
+
+### Status history — C12-R closeout
+
+- F-054 and F-055: VERIFIED WITHIN SCOPE remains unchanged; C12-R A supports both original C11-B effects on distinct documented seed labels. Earlier reported C12 results were known before reconstruction; no claim of magnitude equivalence or independent C12 replication. See [C12-R](research_knowledge/C12-R.md).
+- F-056: INCONCLUSIVE remains unchanged. Informative mutation contrast +0.1573 pp [-1.0544,+1.3690] ordinary interval; null contrast also inconclusive.
+- F-057–F-059, Q-059–Q-060 and M-021: initial registration.
+- F-027/F-028/F-034/F-035/F-037/F-038 and H-007: scope extended in C12-R discussion without status change. All existing open branches retained; no subsequent experiment authorised.

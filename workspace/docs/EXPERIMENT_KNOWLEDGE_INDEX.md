@@ -41,3 +41,7 @@ are proposals, not completed experiments.
 ## Programme-level synthesis
 
 [Cross-experiment scientific synthesis](research_knowledge/CROSS_EXPERIMENT_SYNTHESIS.md) compares support, apparent clashes, unresolved alternatives, endpoint distinctions and prospective dependencies through C11. Retrospective synthesis; original statuses unchanged.
+
+## C12-R · Reconstructed learning cost and targeted confirmation
+
+[C12-R reviewed evidence](research_knowledge/C12-R.md) · F-054–F-059, Q-059/Q-060, M-021. 1,600 active worlds and 6,144 replays; distinct execution identity. A confirms C11-B scoped direction/practical effects; B exploratory. Original C12 unavailable. [Scientific acceptance](research_knowledge/evidence/C12-R/SCIENTIFIC_ACCEPTANCE.md).
