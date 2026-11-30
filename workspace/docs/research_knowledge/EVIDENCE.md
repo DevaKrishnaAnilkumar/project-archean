@@ -51,3 +51,7 @@ Original archives remain separately preserved.
 ## Archive-relative references
 
 Original reports are preserved byte-for-byte. The C09 comparison report links `results/conditions.csv` relative to its original archive; the integrated copy is [C09 conditions](evidence/C09/conditions.csv). Other references to raw ledgers and original archive members may require the separate private archives. Historical checkpoint hashes identify the original research history, which is not fully published in the curated snapshot.
+
+## C12-R reviewed evidence
+
+[C12-R](C12-R.md) · [scientific acceptance](evidence/C12-R/SCIENTIFIC_ACCEPTANCE.md) · [separate reconstruction](evidence/C12-R/reconstruction.json) · [raw archive digest list](evidence/C12-R/Archean_C12_R_Evaluation_SHA256SUMS.txt). Extracts from `Archean_C12_R_Scientific_Review.zip` (SHA-256 `b24589eacb95925034d39a8b8b7d82c9a8e3d869a64729690a7d5379a1ea0639`). Five raw ZIPs preserved separately; the missing original C12 remains unverified.

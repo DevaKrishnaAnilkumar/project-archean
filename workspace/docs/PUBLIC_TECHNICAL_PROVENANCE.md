@@ -14,3 +14,13 @@ The public research tree contains curated historical copies; original checkpoint
 | Lifetime-learning publication | `4fa6bd7ecd3a59fe0d31e0d3dfa3f5239e09e740` | — | [Results](../experiments/v2_3_lifetime_learning/RESULTS.md) |
 
 The cleanup checkpoint was imported byte-for-byte into the workspace during reorganisation. Subsequent workspace-only validation is described in the reproducibility audit; editorial changes are tracked in the [editorial manifest](PUBLIC_EDITORIAL_MANIFEST.csv). See the [research overview](../../README.md), [experiment index](EXPERIMENT_KNOWLEDGE_INDEX.md) and [evidence catalogue](research_knowledge/EVIDENCE.md) for current material. Historic public refs remain accessible through Git history. No history, tag, scientific result or experimental procedure was changed by this navigation revision.
+
+## C12-R reconstruction checkpoints
+
+| Stage | Archived private commit | Reviewed material |
+|---|---|---|
+| Reconstruction design lock | `4544457cd2b4213f2d9f4e87550f01902fdd58fb` | [Protocol](../experiments/c12_learning_cost_recovery/PROTOCOL.md) |
+| Validated implementation | `b048ee9383e448d62dcc456246492f332e729883` | [Source and design](../experiments/c12_learning_cost_recovery/) |
+| Scientific closeout | `b75f3f70c45c3a884363867f441d7fe83dd69439` | [Scientific acceptance](research_knowledge/evidence/C12-R/SCIENTIFIC_ACCEPTANCE.md) |
+
+These identifiers are not direct navigation links. Original C12 execution records are unavailable; the reconstructed evidence is distinct and the earlier reported outcomes were known. Exact protocol locks, seed metadata, raw archives and administrative records are separately preserved. The public source and design match the locked implementation; protocol prose is curated. [C12-R raw archive digests](research_knowledge/evidence/C12-R/Archean_C12_R_Evaluation_SHA256SUMS.txt) identify the five archived evaluation parts.

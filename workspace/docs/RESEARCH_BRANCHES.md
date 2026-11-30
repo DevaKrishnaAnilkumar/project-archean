@@ -40,3 +40,7 @@ No execution authorised.
 ## C11 · Confirmed selection on supplied learning
 
 [C11](research_knowledge/C11.md): F-032, F-054–F-056, M-020 strengthen H-005/H-008 in tested conditions. Cap, duration, overhead and evolution of learning rules remain unresolved. M-014 and M-016–M-019 remain proposed; no C12 authorised.
+
+## C12-R · Learning cost and future controls
+
+[C12-R](research_knowledge/C12-R.md) · M-021 audited. Q-059 (evolved inherited preferences) and Q-060 (causal turnover/cap effect) are new open questions. Confirm B cost effects on fresh labels; viable frozen/null controls, independent learning operating/opportunity costs, reward/cap factorial and M-017 remain proposed. No new execution authorised.

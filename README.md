@@ -21,7 +21,7 @@ Project Archean explores this question through Python/NumPy and C++ simulations.
 
 The spatial studies measure navigation and cue dependence under defined selection and sensory rules. The inheritance study causally compares supplied memory states in a separate model with a designed learning and copying mechanism. The historical age plot is not a direct navigation measure. None of these experiments establishes the emergence of general intelligence, consciousness or the evolution of an inheritance channel.
 
-## Current research — through C11
+## Current research — through C12-R
 
 The programme investigates when adaptive information processing is favoured by survival and reproduction, rather than directly rewarding intelligence. The current studies select among supplied mechanisms; they do not establish spontaneous learning-rule evolution or general intelligence.
 
@@ -33,9 +33,10 @@ The programme investigates when adaptive information processing is favoured by s
 | [C08](workspace/docs/research_knowledge/C08.md) | Exploratory joint learning/sensing enrichment under stable cheap cues. Three contrasts subsequently confirmed by C11-A. |
 | [C09](workspace/docs/research_knowledge/C09.md) | Acquired-information retention can enrich under persistent conditions; transfer costs and changing mappings qualify benefit. Exploratory. |
 | [C10](workspace/docs/research_knowledge/C10.md) | Recombination generates absent supplied trait combinations; memory pooling effects depend on conditions. Exploratory; novelty is not adaptation. |
-| [C11](workspace/docs/research_knowledge/C11.md) | Three fresh-seed confirmation contrasts and two new controlled learning contrasts. See below. |
+| [C11](workspace/docs/research_knowledge/C11.md) | Three fresh-seed confirmation contrasts and two controlled learning contrasts, the latter subsequently supported by C12-R A. |
+| [C12-R](workspace/docs/research_knowledge/C12-R.md) | Targeted confirmation of C11-B and exploratory constitutive learning-cost effects; see the [study guide](workspace/experiments/c12_learning_cost_recovery/). |
 
-### Latest primary results (C11)
+### Primary results (C11)
 
 | Contrast | Mean (percentage points) | Adjusted confidence interval |
 |---|---:|---:|
@@ -45,9 +46,22 @@ The programme investigates when adaptive information processing is favoured by s
 | B-P1 learning-only minus frozen-only population occupancy | +82.06 | [81.45, 82.66] |
 | B-P2 informative minus null learning-frequency enrichment | +42.41 | [40.41, 44.41] |
 
-Each study uses 64 matched seed blocks. A uses a separate three-comparison Bonferroni family; B uses a two-comparison family. A confirms direction and practical effect in three original settings, not exact magnitudes. B is new controlled evidence with fixed sensing, zero extra learning overhead and supplied Bayesian updating. It is not independently replicated. All 430 extinct evaluation worlds are retained, including all 256 B null-cue worlds. No external peer review has occurred.
+Each study uses 64 matched seed blocks. A uses a separate three-comparison Bonferroni family; B uses a two-comparison family. A confirms direction and practical effect in three original settings, not exact magnitudes. B is new controlled evidence with fixed sensing, zero extra learning overhead and supplied Bayesian updating. C12-R A subsequently supports both directions and practical effects; the original C12 execution remains unverified. All 430 extinct evaluation worlds are retained, including all 256 B null-cue worlds. No external peer review has occurred.
 
 [Cross-experiment scientific synthesis](workspace/docs/research_knowledge/CROSS_EXPERIMENT_SYNTHESIS.md) · [Evidence catalogue and checksums](workspace/docs/research_knowledge/EVIDENCE.md) · [C11 protocol](workspace/experiments/c11_learning_confirmation/PROTOCOL.md) · [C11 analysis](workspace/experiments/c11_learning_confirmation/ANALYSIS.md).
+
+### Latest primary results (C12-R)
+
+| Contrast | Mean (percentage points) | Adjusted 97.5% CI |
+|---|---:|---:|
+| A-P1 learning-only minus frozen-only population occupancy | +81.81 | [81.18, 82.43] |
+| A-P2 informative minus null learning-frequency enrichment | +42.06 | [40.15, 43.98] |
+| B-P1 learner occupancy, cost 1 minus cost 0 | -88.94 | [-89.39, -88.49] |
+| B-P2 mixed learning enrichment, cost 1 minus cost 0 | -58.84 | [-61.16, -56.52] |
+
+Each study uses 64 matched seed blocks and its own two-comparison Bonferroni family. Study A supports C11-B within scope; Study B is exploratory. The cost-response region 0.5–0.75 is descriptive, not an exact threshold. The frozen reference became extinct in 56/64 worlds; relative advantage does not imply viability. All 875 extinct C12-R evaluation worlds are retained. The original C12 evidence is missing and earlier reported outcomes were known before reconstruction; C12-R is the recoverable execution, not a second independent replication of C12. No external peer review has occurred.
+
+[Study guide and reproduction](workspace/experiments/c12_learning_cost_recovery/) · [C12-R protocol](workspace/experiments/c12_learning_cost_recovery/PROTOCOL.md) · [Scientific acceptance](workspace/docs/research_knowledge/evidence/C12-R/SCIENTIFIC_ACCEPTANCE.md) · [Study A data](workspace/docs/research_knowledge/evidence/C12-R/A/primary_seed_contrasts.csv) · [Study B data](workspace/docs/research_knowledge/evidence/C12-R/B/primary_seed_contrasts.csv).
 
 ## Research direction
 
@@ -63,7 +77,7 @@ The [workspace](workspace/) preserves the previously organised cross-experiment 
 
 ## Publication and reproducibility scope
 
-This curated scientific snapshot preserves the integrated source, protocols, findings, negative outcomes and summary evidence through C11. Full raw C01–C11 archives and original prospective-lock Git history are preserved separately in the private research archive. The historical lock hashes in reports identify those original private checkpoints; they are not all reachable from this public snapshot. This publication does not itself provide all raw-ledger files required to independently reconstruct every result. The evidence manifest identifies the available extracts and their source archives. No raw private conversation archive is included.
+This curated scientific snapshot preserves the integrated source, protocols, findings, negative outcomes and summary evidence through C12-R. Full raw C01–C12-R archives and original prospective-lock Git history are preserved separately in the private research archive. The historical lock hashes in reports identify those original private checkpoints; they are not all reachable from this public snapshot. This publication does not itself provide all raw-ledger files required to independently reconstruct every result. The evidence manifest identifies the available extracts and their source archives. No raw private conversation archive is included.
 
 ## Historical research and technical provenance
 

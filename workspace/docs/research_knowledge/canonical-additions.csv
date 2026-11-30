@@ -59,3 +59,9 @@ F-054,"Supplied lifetime learning improves population viability under stable inf
 F-055,"Selection favours supplied learning from standing heritable variation without mutation: informative-minus-null living-frequency enrichment +42.4144 pp [40.4140,44.4147] adjusted 97.5% interval.",VERIFIED WITHIN SCOPE,H-005;H-008;F-032;F-035;F-038,C11.md
 F-056,"Learning-locus mutation effect on informative mixed-population enrichment is uncertain: -1.0157 pp [-2.1274,+0.0959] ordinary 95% interval.",INCONCLUSIVE,F-055;Q-055,C11.md
 M-020,C11 targeted fresh-seed confirmation and controlled learning mechanism investigation.,AUDITED,F-032;F-054;F-055;F-056;H-005;H-008,C11.md
+F-057,"At fixed sensing, stable informative cues and zero mutation, constitutive learning overhead 1 versus 0 reduced learning-only population occupancy by 88.9392 pp and mixed learning-frequency enrichment by 58.8398 pp.",EXPLORATORY EVIDENCE,F-034;F-035;F-038;Q-004;H-007,C12-R.md
+F-058,Higher realised resource-choice accuracy can coexist with reduced occupancy and extinction under a constitutive learning cost.,EXPLORATORY EVIDENCE,F-027;F-028;F-034;F-057,C12-R.md
+F-059,"At overhead .125 versus zero, learning-only populations produced more births and deaths despite lower realised population occupancy.",EXPLORATORY EVIDENCE,F-036;F-037;F-038;Q-041;Q-060,C12-R.md
+Q-059,When do evolvable inherited behavioural preferences outperform supplied lifetime learning under matched ecological and energetic conditions?,OPEN QUESTION,H-007;H-008;Q-004;Q-054;M-017,C12-R.md
+Q-060,Does mortality-mediated release of population slots causally increase reproduction and turnover at small positive learning cost?,OPEN QUESTION,F-036;F-037;F-059;Q-041;M-016,C12-R.md
+M-021,"C12-R reconstruction, C11-B targeted confirmation and controlled learning-overhead exploration.",AUDITED,F-054;F-055;F-056;F-057;F-058;F-059;Q-059;Q-060,C12-R.md
